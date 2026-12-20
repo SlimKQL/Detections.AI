@@ -1,4 +1,4 @@
-<H1>[KQLWizard](https://kqlwizard.com) 🧙‍♂️ - KQL Sentinel & Defender queries</H1>
+<H1>KQLWizard 🧙‍♂️ - KQL Sentinel & Defender queries</H1>
 
 
 The purpose of this repository is to share KQL queries and threat‑hunting detections that anyone can use to strengthen their defenses. These queries are designed to expand detection coverage across Microsoft Security product logs, helping uncover activities that may not trigger alerts by default. By leveraging logs, many otherwise hidden behaviors can be surfaced and investigated.
@@ -22,3 +22,5 @@ Detections.Ai Community Group
 [SlimKQL 2026 Knowledge](https://detections.ai/workspace/group/1b5275d9-4a30-4a11-8718-de08bc85b109/knowledge)
 
 [SlimKQL Quantum-safe](https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/tree/main/Quantum-safe)
+
+🧙‍♂️[KQLWizard](https://kqlwizard.com)
