@@ -1,4 +1,4 @@
-<H1>KQLWizard 🧙‍♂️ - KQL Sentinel & Defender queries</H1>
+<H1>[KQLWizard](https://kqlwizard.com) 🧙‍♂️ - KQL Sentinel & Defender queries</H1>
 
 
 The purpose of this repository is to share KQL queries and threat‑hunting detections that anyone can use to strengthen their defenses. These queries are designed to expand detection coverage across Microsoft Security product logs, helping uncover activities that may not trigger alerts by default. By leveraging logs, many otherwise hidden behaviors can be surfaced and investigated.
